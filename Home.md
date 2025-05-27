@@ -1,6 +1,6 @@
 Welcome to (Digital Marketing Companies Insider), your premier destination for in-depth insights, expert reviews, and the latest trends in the digital marketing world. Whether you are a business owner looking for the best digital marketing agency, a marketer searching for industry updates, or a student eager to learn the nuances of digital advertising, [DMC Insider](https://dmcinsider.com/) is here to equip you with the knowledge and tools you need.
 
-Who We Are
+[Who We Are
 At DMC Insider, we are a team of passionate marketers, industry experts, and digital strategists dedicated to unraveling the complexities of the digital marketing landscape. Our mission is simple: to provide businesses, professionals, and enthusiasts with comprehensive, unbiased, and up-to-date information about digital marketing companies, services, strategies, and tools.
 
 We believe that transparency and knowledge empower businesses to make informed decisions. With the digital marketing industry evolving at an unprecedented pace, we strive to bridge the gap between businesses seeking marketing solutions and agencies providing them. Our platform is designed to be a trusted resource for digital marketing insights, comparisons, and recommendations.
@@ -46,4 +46,4 @@ Join our thriving community of marketers, business owners, and industry experts.
 
 Together, let’s navigate the digital marketing world smarter and more efficiently.
 
-Welcome to DMC Insider – Your Trusted Guide to the Digital Marketing Industry.
+Welcome to DMC Insider – Your Trusted Guide to the Digital Marketing Industry.](https://github.com/dmcinsider/DigitalMarketingCompanies/issues/1)
